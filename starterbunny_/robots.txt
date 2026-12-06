@@ -1,0 +1,7 @@
+# StarterBunny robots.txt
+# PLACEHOLDER DOMAIN: Replace https://starterbunny.example with your final production domain before publishing.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://starterbunny.example/sitemap.xml
